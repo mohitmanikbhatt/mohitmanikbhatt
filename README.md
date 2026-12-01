@@ -90,3 +90,5 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1DA1F2,100:0E75B6&height=100&section=footer" width="100%" alt=""/>
+
+Design by Mohit Manik Bhatt. Please don't copy without permission.
