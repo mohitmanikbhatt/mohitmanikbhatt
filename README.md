@@ -71,7 +71,7 @@
 
 - **[AI Brand Voice Generator](https://github.com/mohitmanikbhatt/AI-Brand-Voice-Generator)**: learns a brand's tone from sample text and generates on-brand social posts, emails, taglines, ad headlines and blog intros using Google Gemini + LangChain.
 - **[Predictive Maintenance System](https://github.com/mohitmanikbhatt/pm)**: AI-based predictive maintenance built with FastAPI, React and machine learning.
-- **[Amrapali Assistant](https://github.com/mohitmanikbhatt/amrapali-assistant)**: a Python-based assistant project.
+- **[Amrapali Assistant](https://github.com/mohitmanikbhatt/amrapali-assistant)**: AI Campus Assistant built using Python and RAG (Retrieval-Augmented Generation) to answer university and campus-related queries.
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
